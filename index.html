@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite mostrar correctamente los acentos y caracteres especiales como la ñ -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ajusta el área de visualización al ancho de la pantalla -->
+
+    <title>Página de Ximena / Navidad</title>
+
+    <!-- Resume el contenido de la página -->
+    <meta name="description"
+          content="Página de Ximena, donde comparto mis gustos por la Navidad, los videojuegos y la música">
+
+    <!-- Ayuda a los motores de búsqueda a identificar el contenido -->
+    <meta name="keywords"
+          content="Ximena, Navidad, videojuegos, música, comida">
+
+    <!-- Indica el autor de la página -->
+    <meta name="author" content="Ximena Espinoza Nolasco">
+
+    <!-- Aviso de contenido propio -->
+    <meta name="copyright"
+          content="© 2026 Ximena Espinoza Nolasco. Todos los derechos reservados.">
+
+    <!-- Cargamos el CSS de Bootstrap desde Internet -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons permite utilizar iconos sin descargar imágenes -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Conectamos nuestro propio archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container my-4">
+
+        <!-- ============ ENCABEZADO ============ -->
+
+        <header id="inicio"
+                class="bg-dark text-white text-center p-5 rounded-4 shadow mb-4">
+
+            <p class="text-warning">Mi espacio personal</p>
+
+            <h1 class="display-5 fw-bold">
+                Bienvenido a la página de Ximena
+            </h1>
+
+            <p class="lead">
+                Navidad, videojuegos, series, música
+            </p>
+
+            <a href="#pasatiempos" class="btn btn-warning">
+                Conoce mis gustos
+            </a>
+
+        </header>
+
+
+        <!-- ============ ALERTA ============ -->
+
+        <div class="alert alert-info mt-4 mb-4 p-3" role="alert">
+            ¡Bienvenido! Aquí comparto mis gustos por la Navidad, la música y los videojuegos.
+        </div>
+
+        <!-- ========== BOTONES PARA NAVEGAR ========== -->
+
+        <nav class="navbar navbar-expand-lg bg-light mb-4"
+             aria-label="Secciones de la página">
+
+            <div class="container-fluid">
+
+                <!-- href=#inicio lleva al elemento con id="inicio" -->
+                <a class="navbar-brand" href="#inicio">
+                    Página de Ximena
+                </a>
+
+                <!-- Botón para abrir o cerrar el menú -->
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir o cerrar menú">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <div class="navbar-nav gap-2">
+
+                        <a href="#pasatiempos" class="btn btn-primary">
+                            Mis pasatiempos
+                        </a>
+
+                        <a href="#comidas" class="btn btn-success mb-2">
+                            Mis comidas favoritas
+                        </a>
+
+                        <a href="#planes" class="btn btn-warning mb-2">
+                            Mis planes para desconectarme
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- =========== NAVS: ENLACES DE NAVEGACIÓN =========== -->
+
+        <!-- nav crea una lista de navegación con Bootstrap -->
+        <ul class="nav">
+
+            <li class="nav-item">
+                <a class="nav-link active" href="#pasatiempos">
+                    Mis pasatiempos
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#comidas">
+                    Mis comidas
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#planes">
+                    Mis planes
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- ========= PRESENTACIÓN ========= -->
+
+        <h2>Me gusta mucho la Navidad</h2>
+
+        <h3>Me gusta comer enchiladas y tacos</h3>
+
+        <h4>Me gusta disfrutar de la época navideña y sus decoraciones</h4>
+
+        <h5>Me gusta mucho la música, especialmente la música electrónica</h5>
+
+        <h6>Mis pasatiempos favoritos son escuchar música y jugar videojuegos</h6>
+
+        <!-- =========== CARRUSEL =========== -->
+
+        <section class="mt-4">
+
+            <h2 class="text-primary">Mis gustos en imágenes</h2>
+
+            <!-- El carrusel crea el componente y slide agrega la transición -->
+            <div id="carrusel" class="carousel slide bg-dark">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img
+                            src="img/Imagen_navideña.png"
+                            class="d-block w-100"
+                            alt="Imagen de Navidad">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img
+                            src="img/Musica_electronica.jpg"
+                            class="d-block w-100"
+                            alt="Imagen de música">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img
+                            src="img/Navidad_nevada junto_al_árbol.png"
+                            class="d-block w-100"
+                            alt="Imagen de Navidad">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide="prev"
+                        aria-label="Imagen anterior">
+
+                    <span class="carousel-control-prev-icon"
+                          aria-hidden="true"></span>
+
+                </button>
+
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carrusel"
+                        data-bs-slide="next"
+                        aria-label="Imagen siguiente">
+
+                    <span class="carousel-control-next-icon"
+                          aria-hidden="true"></span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- =========== GALERÍA INTERACTIVA =========== -->
+
+        <section id="galeriaInteractiva"
+                 class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+            <h2 class="text-primary">
+                Mi galería interactiva
+            </h2>
+
+            <p>Agrega imágenes sobre tus gustos y pasatiempos.</p>
+
+            <!-- Input permite ingresar información.
+                 En este caso recibiremos la URL de una imagen. -->
+
+            <label for="urlImagen" class="form-label">
+                Dirección de la imagen
+            </label>
+
+            <div class="input-group mb-3">
+
+                <input type="url"
+                       class="form-control"
+                       id="urlImagen"
+                       placeholder="https://ejemplo.com/imagen.jpg">
+
+                <button type="button"
+                        class="btn btn-primary"
+                        id="agregarImagen">
+
+                    <i class="bi bi-image"></i>
+                    Agregar imagen
+
+                </button>
+
+            </div>
+
+            <!-- JavaScript se encargará de agregar las imágenes -->
+
+            <div id="contenedorGaleria"
+                 class="row row-cols-1 row-cols-md-3 g-3">
+            </div>
+
+        </section>
+
+        <!-- ============ TARJETAS ============ -->
+
+        <section class="mt-4">
+
+            <h2 class="text-primary">Acerca de mis gustos</h2>
+
+            <div class="row g-3">
+
+                <!-- Tarjeta básica -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">¿Qué me gusta?</h5>
+
+                            <p class="card-text">
+                                Me gusta mucho la Navidad, escuchar música y aprender cosas nuevas.
+                            </p>
+
+                            <a href="#planes" class="btn btn-primary">
+                                Conoce mis planes
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Tarjeta con imagen de Navidad -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <img
+                            src="img/NAVIDAD.jpg"
+                            alt="Imagen de Navidad"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Navidad</h5>
+
+                            <p class="card-text">
+                                Me gusta mucho la Navidad por sus decoraciones, luces y ambiente.
+                            </p>
+
+                            <a href="#pasatiempos" class="btn btn-danger">
+                                Conoce mis pasatiempos
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Tarjeta con imagen de videojuegos -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <img
+                            src="img/video_juegos.jpg"
+                            alt="Imagen de videojuegos"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Videojuegos</h5>
+
+                            <p class="card-text">
+                                Me gusta mucho jugar videojuegos en mi tiempo libre.
+                            </p>
+
+                            <a href="#pasatiempos" class="btn btn-danger">
+                                Conoce mis pasatiempos
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Tarjeta con imagen de música -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100 border-warning border-3 rounded-4">
+
+                        <div class="card-header">
+                            Mi música favorita
+                        </div>
+
+                        <img
+                            src="img/Musica_electronica.jpg"
+                            alt="Imagen de música"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Música</h5>
+
+                            <p class="card-text">
+                                Me gusta mucho escuchar música, especialmente la música electrónica.
+                            </p>
+
+                            <a href="#pasatiempos" class="btn btn-danger">
+                                Conoce mis pasatiempos
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ============ TIENDA ============ -->
+
+        <section id="tienda" class="mt-4">
+
+            <h2 class="text-primary">Tienda de Ximena</h2>
+
+            <p>Conoce mis productos de colección</p>
+
+            <div class="row justify-content-center g-4 align-items-start">
+
+                <!-- Tarjeta del producto -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card" id="tarjetaProducto">
+
+                        <img
+                            src="img/Imagen_navideña.png"
+                            class="img-fluid mx-auto"
+                            width="200"
+                            alt="Figura de Santa Claus">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Figura de Navidad
+                            </h5>
+
+                            <p class="card-text">
+                                Figura de colección de Navidad con detalles especiales.
+                            </p>
+
+                            <h4 class="text-success">$1,500.00</h4>
+
+                            <p id="mensajeProducto"
+                               class="text-danger fw-bold"
+                               style="display: none;"
+                               aria-live="polite">
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-success mb-2"
+                                    id="seleccionarProducto">
+
+                                <i class="bi bi-cart-plus"></i>
+                                Seleccionar producto
+
+                            </button>
+
+                            <button type="button"
+                                    class="btn btn-danger mb-2"
+                                    id="retirarProducto">
+
+                                <i class="bi bi-cart-trash"></i>
+                                Retirar producto
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- =========== CARRITO DE COMPRAS =========== -->
+
+                <!-- Segunda columna de Bootstrap dentro de la misma fila -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card shadow-sm rounded-4 overflow-hidden">
+
+                        <!-- Encabezado del carrito -->
+
+                        <div class="card-header bg-dark text-white">
+
+                            <i class="bi bi-cart3"></i>
+                            Mi carrito de compras
+
+                            <span id="contadorCarrito"
+                                  class="badge bg-warning text-dark">
+                                0
+                            </span>
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <!-- Mensaje que aparece cuando el carrito está vacío -->
+
+                            <p id="carritoVacio" class="text-secondary">
+                                Tu carrito está vacío.
+                            </p>
+
+                            <!-- JavaScript agregará los productos mediante el DOM -->
+
+                            <ul id="listaCarrito"
+                                class="list-group mb-3">
+                            </ul>
+
+                            <hr>
+
+                            <h5>Total de compra:</h5>
+
+                            <h3 id="totalCarrito" class="text-success">
+                                $0.00
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================ TESTIMONIOS ================ -->
+
+        <section id="testimonios" class="mt-4">
+
+            <h2 class="text-primary">Testimonios</h2>
+
+            <p class="text-center">
+                Esto es lo que dicen los testimonios
+            </p>
+
+            <div class="row g-3">
+
+                <!-- Testimonio 1 -->
+
+                <div class="col-12 col-md-4">
+
+                    <div class="card h-100 text-center shadow">
+
+                        <div class="card-body">
+
+                            <img src="img/Testimonio_1.jpg"
+                                 class="rounded-circle mx-auto foto-testimonio"
+                                 alt="Foto de testimonio 1">
+
+                            <h5 class="card-title">Ana Martínez</h5>
+
+                            <p class="card-text">
+                                "Me encanta la página de Ximena, y la sección de Navidad"
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Testimonio 2 -->
+
+                <div class="col-12 col-md-4">
+
+                    <div class="card h-100 text-center shadow">
+
+                        <div class="card-body">
+
+                            <img src="img/Testimonio_2.jpg"
+                                 class="rounded-circle mx-auto foto-testimonio"
+                                 alt="Foto de testimonio 2">
+
+                            <h5 class="card-title">Luis Gómez</h5>
+
+                            <p class="card-text">
+                                "Me gusta mucho la sección de películas navideñas y los consejos que da Ximena."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Testimonio 3 -->
+
+                <div class="col-12 col-md-4">
+
+                    <div class="card h-100 text-center shadow">
+
+                        <div class="card-body">
+
+                            <img src="img/Testimonio_3.jpg"
+                                 class="rounded-circle mx-auto foto-testimonio"
+                                 alt="Foto de testimonio 3">
+
+                            <h5 class="card-title">María López</h5>
+
+                            <p class="card-text">
+                                "Me gusta mucho la sección de series navideñas y los comentarios de Ximena."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LISTA NO ORDENADA -->
+
+        <section>
+
+            <h2 id="pasatiempos">Cosas que hago en mi tiempo libre</h2>
+
+            <!-- ul crea una lista no ordenada, li crea un elemento de la lista -->
+
+            <ul>
+                <li>Escuchar música</li>
+                <li>Jugar videojuegos</li>
+                <li>Ver películas</li>
+                <li>Disfrutar de la Navidad</li>
+            </ul>
+
+        </section>
+
+        <!-- ============ TABS: PESTAÑAS ============ -->
+
+        <section>
+
+            <h2>Conoce más sobre mis gustos</h2>
+
+            <!-- nav-tabs muestra los botones como pestañas -->
+
+            <ul class="nav nav-tabs">
+
+                <li class="nav-item">
+
+                    <button class="nav-link active"
+                            data-bs-toggle="tab"
+                            data-bs-target="#Navidad"
+                            type="button">
+
+                        Navidad
+
+                    </button>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <button class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#musica"
+                            type="button">
+
+                        Música
+
+                    </button>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <button class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#videojuegos"
+                            type="button">
+
+                        Videojuegos
+
+                    </button>
+
+                </li>
+
+            </ul>
+
+            <!-- tab-content contiene la información de las pestañas -->
+
+            <div class="tab-content mt-3">
+
+                <div class="tab-pane fade show active" id="Navidad">
+                    <p>Me gusta mucho la Navidad, sus luces, decoraciones y ambiente.</p>
+                </div>
+
+                <div class="tab-pane fade" id="musica">
+                    <p>Me gusta escuchar música, especialmente la música electrónica.</p>
+                </div>
+
+                <div class="tab-pane fade" id="videojuegos">
+                    <p>Me gusta jugar videojuegos en mi tiempo libre.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LISTA ORDENADA -->
+
+        <section>
+
+            <h2 id="comidas">Mis comidas favoritas</h2>
+
+            <!-- ol crea una lista ordenada -->
+
+            <ol>
+                <li>Enchiladas</li>
+                <li>Tacos</li>
+                <li>Hamburguesas</li>
+                <li>Chilaquiles</li>
+                <li>Alitas</li>
+            </ol>
+
+        </section>
+
+        <!-- TABLA -->
+
+        <h2 id="planes">Mis planes para desconectarme</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered">
+
+                <!-- tr crea una fila de la tabla, th crea un encabezado -->
+
+                <tr>
+                    <th>Tiempo disponible</th>
+                    <th>Planes</th>
+                    <th>Qué necesito</th>
+                </tr>
+
+                <!-- td crea una celda de la tabla -->
+
+                <tr>
+                    <td>2 horas</td>
+                    <td>Jugar videojuegos</td>
+                    <td>Consola y videojuegos</td>
+                </tr>
+
+                <tr>
+                    <td>1 hora</td>
+                    <td>Escuchar música</td>
+                    <td>Audífonos y celular</td>
+                </tr>
+
+                <tr>
+                    <td>3 horas</td>
+                    <td>Ver películas</td>
+                    <td>Televisión y palomitas</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- =========== LISTA INTERACTIVA DE PENDIENTES =========== -->
+
+        <section id="pendientes"
+                 class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+            <h2 class="text-primary">
+
+                <i class="bi bi-list-check"></i>
+                Mis próximos planes
+
+            </h2>
+
+            <p>Agrega las actividades que te gustaría realizar.</p>
+
+            <!-- Input permite escribir una nueva actividad -->
+
+            <label for="nuevaTarea" class="form-label">
+                Nueva actividad
+            </label>
+
+            <div class="input-group mb-3">
+
+                <input type="text"
+                       class="form-control"
+                       id="nuevaTarea"
+                       placeholder="Escribe un nuevo pendiente...">
+
+                <button type="button"
+                        class="btn btn-primary"
+                        id="agregarTarea">
+
+                    <i class="bi bi-plus-circle"></i>
+                    Agregar
+
+                </button>
+
+            </div>
+
+            <!-- ul crea una lista no ordenada -->
+
+            <ul id="listaTareas" class="list-group mb-3">
+
+                <li id="tarea1" class="list-group-item">
+                    Ver la película de Rocky
+                </li>
+
+                <li id="tarea2" class="list-group-item">
+                    Aprender más sobre JavaScript
+                </li>
+
+                <li id="tarea3" class="list-group-item">
+                    Salir a pasear en moto
+                </li>
+
+            </ul>
+
+            <!-- JavaScript utilizará este botón para eliminar el primer elemento -->
+
+            <button type="button"
+                    class="btn btn-outline-danger"
+                    id="eliminarTarea">
+
+                <i class="bi bi-trash"></i>
+                Eliminar primer pendiente
+
+            </button>
+
+        </section>
+
+        <!-- ========== OFFCANVAS: PANEL LATERAL ========== -->
+
+        <section class="mt-4">
+
+            <h2>Más información sobre mí</h2>
+
+            <!-- Botón para abrir el panel lateral -->
+
+            <button class="btn btn-primary"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#panelXimena">
+
+                Conoce más sobre Ximena
+
+            </button>
+
+            <!-- offcanvas crea el panel desplegable -->
+
+            <div class="offcanvas offcanvas-end"
+                 tabindex="-1"
+                 id="panelXimena"
+                 aria-labelledby="tituloPanel">
+
+                <!-- Encabezado del panel -->
+
+                <div class="offcanvas-header">
+
+                    <h5 id="tituloPanel">Acerca de Ximena</h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas"
+                            aria-label="Cerrar">
+                    </button>
+
+                </div>
+
+                <!-- Contenido principal del panel -->
+
+                <div class="offcanvas-body">
+
+                    <p>Me gusta mucho la Navidad y sus decoraciones.</p>
+
+                    <p>También disfruto escuchar música y jugar videojuegos.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========== FORMULARIO DE GUSTOS =========== -->
+
+        <section class="mt-4 p-4 border rounded-3 bg-light">
+
+            <h2 class="text-center">¿Qué tanto tenemos en común?</h2>
+
+            <p class="text-center">
+                Cuéntame un poco sobre ti y comparte tus gustos.
+            </p>
+
+            <!-- form agrupa todos los campos de nuestro formulario -->
+
+            <form id="formularioGustos">
+
+                <!-- =========== INPUT: NOMBRE =========== -->
+
+                <label for="nombre" class="form-label">
+                    ¿Cómo te llamas?
+                </label>
+
+                <input type="text"
+                       class="form-control mb-3"
+                       id="nombre"
+                       placeholder="Escribe tu nombre"
+                       required>
+
+                <!-- ========== SELECT: TEMA FAVORITO ========== -->
+
+                <label for="tema" class="form-label">
+                    ¿Qué tema te gusta más?
+                </label>
+
+                <select class="form-select mb-3" id="tema" required>
+
+                    <option value="" selected disabled>
+                        Selecciona una opción
+                    </option>
+
+                    <option value="navidad">Navidad</option>
+                    <option value="musica">Música</option>
+                    <option value="videojuegos">Videojuegos</option>
+                    <option value="peliculas">Películas</option>
+
+                </select>
+
+                <!-- ========== CHECKBOX: PASATIEMPOS ========== -->
+
+                <p>¿Qué haces en tu tiempo libre?</p>
+
+                <div class="form-check">
+
+                    <input class="form-check-input"
+                           type="checkbox"
+                           id="navidad"
+                           checked>
+
+                    <label class="form-check-label" for="navidad">
+                        Disfrutar de la Navidad
+                    </label>
+
+                </div>
+
+                <div class="form-check">
+
+                    <input class="form-check-input"
+                           type="checkbox"
+                           id="escucharMusica">
+
+                    <label class="form-check-label" for="escucharMusica">
+                        Escuchar música
+                    </label>
+
+                </div>
+
+                <div class="form-check">
+
+                    <input class="form-check-input"
+                           type="checkbox"
+                           id="checkVideojuegos">
+
+                    <label class="form-check-label" for="checkVideojuegos">
+                        Jugar videojuegos
+                    </label>
+
+                </div>
+
+                <div class="form-check mb-3">
+
+                    <input class="form-check-input"
+                           type="checkbox"
+                           id="peliculas">
+
+                    <label class="form-check-label" for="peliculas">
+                        Ver películas
+                    </label>
+
+                </div>
+
+                <!-- =========== RADIO: MÚSICA FAVORITA =========== -->
+
+                <p>¿Qué música prefieres?</p>
+
+                <div class="form-check">
+
+                    <input class="form-check-input"
+                           type="radio"
+                           name="musica"
+                           id="electronica"
+                           checked>
+
+                    <label class="form-check-label" for="electronica">
+                        Electrónica
+                    </label>
+
+                </div>
+
+                <div class="form-check">
+
+                    <input class="form-check-input"
+                           type="radio"
+                           name="musica"
+                           id="pop">
+
+                    <label class="form-check-label" for="pop">
+                        Pop
+                    </label>
+
+                </div>
+
+                <div class="form-check mb-3">
+
+                    <input class="form-check-input"
+                           type="radio"
+                           name="musica"
+                           id="otro">
+
+                    <label class="form-check-label" for="otro">
+                        Otro género
+                    </label>
+
+                </div>
+
+                <!-- ========== TEXTAREA: RECOMENDACIÓN ========== -->
+
+                <label for="recomendacion" class="form-label">
+                    Recomiéndame una película, canción o videojuego
+                </label>
+
+                <textarea class="form-control mb-3"
+                          id="recomendacion"
+                          rows="3"
+                          placeholder="Escribe aquí tu recomendación..."></textarea>
+
+                <!-- =========== BOTÓN DEL FORMULARIO =========== -->
+
+                <div class="d-flex flex-wrap gap-2">
+
+                    <button type="submit" class="btn btn-primary">
+                        Enviar respuestas
+                    </button>
+
+                    <button type="reset" class="btn btn-secondary">
+                        Limpiar formulario
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- ========== PIE DE PÁGINA ========== -->
+
+        <footer class="d-flex flex-wrap justify-content-between
+                       align-items-center gap-2 mt-4 p-3 bg-dark
+                       text-white rounded-3">
+
+            <p class="mb-0">
+                Página de Ximena
+            </p>
+
+            <!-- =========== REDES SOCIALES =========== -->
+
+            <!-- Enlaces e iconos de Bootstrap -->
+
+            <div class="redes-sociales d-flex gap-3">
+
+                <!-- Instagram -->
+                <a href="https://https://www.instagram.com/xim_espinoza18?fqnt=MTk5YmdtejliN3V4dA=="
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="instagram"
+                   aria-label="Instagram">
+
+                    <i class="bi bi-instagram"></i>
+
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@ximenaespinoza481?is_from_webapp=1&sender_device=pc"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="tiktok"
+                   aria-label="TikTok">
+
+                    <i class="bi bi-tiktok"></i>
+
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/1EUFHSh8yj/?mibextid=wwXIfr"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="facebook"
+                   aria-label="Facebook">
+
+                    <i class="bi bi-facebook"></i>
+
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://www.youtube.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="youtube"
+                   aria-label="YouTube">
+
+                    <i class="bi bi-youtube"></i>
+
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/5217131072622?text=¡Hola Xime!"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="whatsapp"
+                   aria-label="WhatsApp">
+
+                    <i class="bi bi-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+            <a href="#inicio" class="btn btn-light">
+                Volver al inicio
+            </a>
+
+        </footer>
+
+    </div>
+
+    <!-- Cargamos el JavaScript de Bootstrap.
+         Se usa en componentes interactivos, como los menús desplegables. -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Conectamos nuestro JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>

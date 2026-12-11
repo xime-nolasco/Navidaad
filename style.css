@@ -1,0 +1,206 @@
+/* Body aplica estos estilos para toda la pagina */
+body 
+{
+    background-color: whitesmoke; /*color de fondo */
+    font-family:Arial, Helvetica, sans-serif; /*fuente*/
+    Color:#222222 /*color de texto*/
+}
+    /*color cambia el titulo del titulo principal
+    margin-top agrega el espacio superior*/
+h1 {
+    color: navy;
+    margin-top: 24px;
+} 
+/* El punto indica que selecciojnamos en una clase
+.box aplica estilos al div con la clase box */
+.box {
+    background-color: aliceblue; /* color de fondo */
+    border: 2px solid navy; /*borde */
+    padding: 16px; /*espaciado interno*/
+    margin-bottom: 24px;/*espacio inerior*/
+}
+/*Esta clase resalta las palabras que estan dentro del spam */
+.destacado{
+    color: darkred; /* color de rexto*/
+    font-weight: bold; /*negrita*/
+}
+/* Deja espacio despues de cada sección*/
+::selection {
+    margin-bottom: 32px; /*Espaciado inferior*/
+}
+
+/*Display: Block coloca cada imagen en su propia linea 
+max-width limita el tamaño de la imagen*/
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 12px;
+}
+
+/*border-collapse une los bordes de la celdas.*/
+table{
+    border-collapse: collapse;
+    background-color: white; /*color de fondo*/
+}
+
+/*La coma aplica en los mismos estilos th y td*/
+th, td{
+    border: 1px solid #666666;
+    padding: 8px; /* Espacio interno*/
+}
+
+/*Aplica un fondo a los encabezados*/
+th{
+    background-color: aliceblue;
+}
+/* ========= DISEÑO RESPONSIVO ========== */
+/* Media query para pantallas de 600px o menos */
+
+/* Pantallas pequeñas, como telefonos móviles */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5 rem; /* Tamaño de fuente más pequeño */
+    }
+}
+
+/* =========== REDES SOCIALES =========== */
+
+/* Chicos, seleccionamos todos los enlaces que se
+encuentran dentro de la clase redes-sociales */
+
+.redes-sociales a {
+    color: white; /* Color inicial de los iconos */
+    font-size: 28px; /* Tamaño de los iconos */
+    text-decoration: none; /* Elimina el subrayado */
+    transition: 0.3s; /* Hace que el cambio sea suave */
+}
+
+/* Hover permite cambiar la apariencia de un elemento
+cuando pasamos el cursor sobre él */
+
+/* Instagram */
+.instagram:hover {
+    color: #E1306C;
+}
+
+/* TikTok */
+.tiktok:hover {
+    color: #25F4EE;
+}
+
+/* Facebook */
+.facebook:hover {
+    color: #1877F2;
+}
+
+/* YouTube */
+.youtube:hover {
+    color: #FF0000;
+}
+
+/* WhatsApp */
+.whatsapp:hover {
+    color: #25D366;
+}
+/* =========== GALERÍA INTERACTIVA =========== */
+
+/* Chicos, esta clase dará el mismo tamaño
+a las imágenes que agreguemos desde JavaScript. */
+
+.imagen-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    margin: 0;
+    border-radius: 12px; /* Redondea las esquinas */
+    transition: 0.3s; /* Suaviza la animación */
+}
+
+/* Hover modifica la apariencia de la imagen
+cuando pasamos el cursor sobre ella. */
+
+.imagen-galeria:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========== TIENDA DE Ximena =========== */
+
+/* Seleccionamos la tarjeta de nuestro producto
+mediante su identificador. */
+
+#tarjetaProducto {
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+/* translateY desplaza ligeramente la tarjeta
+hacia arriba cuando pasamos el cursor. */
+
+#tarjetaProducto:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========== CARRITO DE COMPRAS =========== */
+
+/* Agregamos una separación entre los productos
+que aparecen dentro de nuestra lista. */
+
+#listaCarrito li {
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+
+/* =========== ENCABEZADO PRINCIPAL =========== */
+
+/* Chicos, modificamos únicamente el h1
+que se encuentra dentro del header. */
+
+header h1 {
+    color: white;
+}
+
+
+/* =========== FOTOS DE TESTIMONIOS =========== */
+
+/* Todas las fotografías tendrán el mismo tamaño
+sin importar sus dimensiones originales. */
+
+.foto-testimonio {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+
+/* =========== DISEÑO DEL CARRUSEL =========== */
+
+/* overflow: hidden evita que las imágenes
+sobresalgan de las esquinas redondeadas. */
+
+#carrusel {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* Eliminamos el margen de las imágenes
+que se encuentran dentro del carrusel. */
+
+#carrusel .carousel-item img {
+    margin: 0;
+}
+
+
+/* =========== NAVEGACIÓN SUAVE =========== */
+
+/* Chicos, scroll-behavior permite desplazarnos
+suavemente entre las secciones de nuestra página. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
